@@ -1,2 +1,3 @@
 status,filed,form,company,ticker,cik,items,sic_desc,xbrl,xbrl_stale,revenue,revenue_alt,filing_index
-BANKRUPTCY,2026-11-03,8-K,Karyopharm Therapeutics Inc.,KPTI,1503802,"1.01,1.03,2.03,2.04,7.01,8.01,9.01",Pharmaceutical Preparations,yes,,,68498000,https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/0001193125-26-444164-index.htm
+BANKRUPTCY,2026-11-09,8-K,"Childrens Place, Inc.",PLCE,1041859,"1.01,1.03,2.04,5.02,7.01,9.01",Retail-Family Clothing Stores,yes,,321640000,457025000,https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/0001104659-26-124175-index.htm
+BANKRUPTCY,2026-11-10,8-K,MERCER INTERNATIONAL INC.,MERC,1333274,"1.01,1.03,7.01,9.01",Pulp Mills,yes,,1045493000,1390250000,https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/0001193125-26-454094-index.htm

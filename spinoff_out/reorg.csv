@@ -1,3 +1,2 @@
 status,filed,form,company,ticker,cik,items,sic_desc,xbrl,xbrl_stale,revenue,revenue_alt,filing_index
-BANKRUPTCY,2026-11-09,8-K,"Childrens Place, Inc.",PLCE,1041859,"1.01,1.03,2.04,5.02,7.01,9.01",Retail-Family Clothing Stores,yes,,321640000,457025000,https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/0001104659-26-124175-index.htm
-BANKRUPTCY,2026-11-10,8-K,MERCER INTERNATIONAL INC.,MERC,1333274,"1.01,1.03,7.01,9.01",Pulp Mills,yes,,1045493000,1390250000,https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/0001193125-26-454094-index.htm
+EMERGENCE,2026-11-16,8-K,"Nine Energy Service, Inc.",NINE,1532286,"1.01,3.02,7.01,9.01","Oil & Gas Field Services, NEC",yes,,325414000,426713000,https://www.sec.gov/Archives/edgar/data/1532286/000121390026120080/0001213900-26-120080-index.htm

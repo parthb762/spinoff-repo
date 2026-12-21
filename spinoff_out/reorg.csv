@@ -1,2 +1,5 @@
 status,filed,form,company,ticker,cik,items,sic_desc,xbrl,xbrl_stale,revenue,revenue_alt,filing_index
-BANKRUPTCY,2026-12-10,8-K,"LiveWire Group, Inc.  (LVWR, LVWRW)","LVWR,LVWRW",1898795,"1.01,1.03,2.04,7.01,9.01","Motorcycles, Bicycles & Parts",yes,,,22093000,https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/0001898795-26-000141-index.htm
+BANKRUPTCY,2026-12-15,8-K,LIPELLA PHARMACEUTICALS INC.,,1347242,"1.03,3.03,5.02,9.01",Pharmaceutical Preparations,yes,,216117,,https://www.sec.gov/Archives/edgar/data/1347242/000175392626002420/0001753926-26-002420-index.htm
+BANKRUPTCY,2026-12-17,8-K,MERCER INTERNATIONAL INC.,MERCQ,1333274,"1.03,8.01,9.01",Pulp Mills,yes,,1045493000,1390250000,https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/0001193125-26-501356-index.htm
+BANKRUPTCY,2026-12-17,8-K,"Optimum Communications, Inc.",OPTU,1702780,"1.01,1.03,2.04,5.02,7.01,8.01,9.01",Cable & Other Pay Television Services,yes,,6089131000,,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm
+BANKRUPTCY,2026-12-18,8-K,"BX Liquidation, Inc.",BTAIQ,1720893,"1.03,3.03,5.01,5.02,5.03,8.01",Pharmaceutical Preparations,yes,,0,388000,https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/0001104659-26-139112-index.htm
